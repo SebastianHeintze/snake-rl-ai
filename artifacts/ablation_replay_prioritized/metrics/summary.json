@@ -1,0 +1,7 @@
+{
+  "episodes_completed": 1200,
+  "total_steps": 35111,
+  "best_eval_score": 21.6,
+  "elapsed_seconds": 145.85801196098328,
+  "final_checkpoint": "artifacts\\ablation_replay_prioritized\\checkpoints\\last_model.pt"
+}

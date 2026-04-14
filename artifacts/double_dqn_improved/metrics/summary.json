@@ -1,0 +1,7 @@
+{
+  "episodes_completed": 1600,
+  "total_steps": 34165,
+  "best_eval_score": 20.133333333333333,
+  "elapsed_seconds": 192.66386365890503,
+  "final_checkpoint": "artifacts\\double_dqn_improved\\checkpoints\\last_model.pt"
+}

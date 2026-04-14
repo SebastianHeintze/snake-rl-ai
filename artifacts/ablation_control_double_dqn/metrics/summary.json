@@ -1,0 +1,7 @@
+{
+  "episodes_completed": 1200,
+  "total_steps": 35314,
+  "best_eval_score": 20.5,
+  "elapsed_seconds": 176.36829924583435,
+  "final_checkpoint": "artifacts\\ablation_control_double_dqn\\checkpoints\\last_model.pt"
+}

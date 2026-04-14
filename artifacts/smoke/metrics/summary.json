@@ -1,0 +1,7 @@
+{
+  "episodes_completed": 3,
+  "total_steps": 42,
+  "best_eval_score": 0.3333333333333333,
+  "elapsed_seconds": 4.843829393386841,
+  "final_checkpoint": "artifacts\\smoke\\checkpoints\\last_model.pt"
+}

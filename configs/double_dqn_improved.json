@@ -1,0 +1,56 @@
+{
+  "seed": 42,
+  "device": "auto",
+  "environment": {
+    "width": 10,
+    "height": 10,
+    "initial_length": 3,
+    "max_steps_without_food_multiplier": 4,
+    "state_mode": "extended"
+  },
+  "agent": {
+    "gamma": 0.99,
+    "learning_rate": 0.0005,
+    "batch_size": 64,
+    "buffer_capacity": 75000,
+    "target_update_interval": 750,
+    "warmup_steps": 2000,
+    "epsilon_start": 1.0,
+    "epsilon_end": 0.05,
+    "epsilon_decay_steps": 60000,
+    "hidden_sizes": [256, 256],
+    "double_dqn": true,
+    "dueling": false,
+    "prioritized_replay": true,
+    "priority_alpha": 0.6,
+    "priority_beta_start": 0.4,
+    "priority_beta_end": 1.0,
+    "priority_beta_steps": 120000
+  },
+  "training": {
+    "episodes": 1600,
+    "max_total_steps": 220000,
+    "train_frequency": 1,
+    "eval_interval": 50,
+    "eval_episodes": 30,
+    "checkpoint_interval": 100,
+    "log_interval": 25
+  },
+  "reward": {
+    "apple": 1.0,
+    "death": -1.0,
+    "step": -0.005,
+    "closer_to_food": 0.03,
+    "further_from_food": -0.02
+  },
+  "paths": {
+    "checkpoint_dir": "artifacts/double_dqn_improved/checkpoints",
+    "metrics_dir": "artifacts/double_dqn_improved/metrics",
+    "plots_dir": "artifacts/double_dqn_improved/plots"
+  },
+  "render": {
+    "cell_size": 30,
+    "fps": 8,
+    "margin": 20
+  }
+}

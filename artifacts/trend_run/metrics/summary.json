@@ -1,0 +1,7 @@
+{
+  "episodes_completed": 1200,
+  "total_steps": 37428,
+  "best_eval_score": 19.566666666666666,
+  "elapsed_seconds": 124.49723267555237,
+  "final_checkpoint": "artifacts\\trend_run\\checkpoints\\last_model.pt"
+}

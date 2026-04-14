@@ -1,0 +1,7 @@
+{
+  "episodes_completed": 1200,
+  "total_steps": 30819,
+  "best_eval_score": 20.4,
+  "elapsed_seconds": 161.52772760391235,
+  "final_checkpoint": "artifacts\\double_dueling_run\\checkpoints\\last_model.pt"
+}
